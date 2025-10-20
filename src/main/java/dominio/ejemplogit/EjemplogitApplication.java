@@ -10,6 +10,7 @@ public class EjemplogitApplication {
 		SpringApplication.run(EjemplogitApplication.class, args);
 		long var1;
 		long var2;
+		long var3;
 	}
 
 }
