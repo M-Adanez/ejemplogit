@@ -8,6 +8,7 @@ public class EjemplogitApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(EjemplogitApplication.class, args);
+		long var1;
 	}
 
 }
